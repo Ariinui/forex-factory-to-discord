@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:36:10.429087+00:00",
+  "generated_at": "2026-12-01T05:04:41.156756+00:00",
   "last_summary_sent_at": "2026-11-24T03:29:01.625388+00:00",
   "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.ics",
   "timezone": "Pacific/Tahiti",
@@ -47,7 +47,7 @@
     {
       "uid": "147312",
       "summary": "\u2042 SZ CPI m/m",
-      "description": "Impact: High\n\nForecast: -0.3%\n\nPrevious: 0.2%\n\nView Event: https://www.forexfactory.com/calendar/100-sz-cpi-mm",
+      "description": "Impact: High\n\nForecast: -0.2%\n\nPrevious: 0.2%\n\nView Event: https://www.forexfactory.com/calendar/100-sz-cpi-mm",
       "url": "https://www.forexfactory.com/calendar/100-sz-cpi-mm",
       "currency": "CHF",
       "impact": "High",
@@ -57,7 +57,7 @@
     {
       "uid": "149202",
       "summary": "\u2042 CA Employment Change",
-      "description": "Impact: High\n\nForecast: 20.3K\n\nPrevious: -4.7K\n\nView Event: https://www.forexfactory.com/calendar/67-ca-employment-change",
+      "description": "Impact: High\n\nForecast: 19.2K\n\nPrevious: -4.7K\n\nView Event: https://www.forexfactory.com/calendar/67-ca-employment-change",
       "url": "https://www.forexfactory.com/calendar/67-ca-employment-change",
       "currency": "CAD",
       "impact": "High",
@@ -87,7 +87,7 @@
     {
       "uid": "146913",
       "summary": "\u2042 US Non-Farm Employment Change",
-      "description": "Impact: High\n\nForecast: 92K\n\nPrevious: 165K\n\nView Event: https://www.forexfactory.com/calendar/66-us-non-farm-employment-change",
+      "description": "Impact: High\n\nForecast: 94K\n\nPrevious: 165K\n\nView Event: https://www.forexfactory.com/calendar/66-us-non-farm-employment-change",
       "url": "https://www.forexfactory.com/calendar/66-us-non-farm-employment-change",
       "currency": "USD",
       "impact": "High",
