@@ -1,238 +1,218 @@
 {
-  "generated_at": "2026-12-12T19:31:08.235106+00:00",
+  "generated_at": "2026-12-13T08:08:34.358543+00:00",
   "last_summary_sent_at": "2026-12-08T05:48:24.216000+00:00",
   "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.ics",
   "timezone": "Pacific/Tahiti",
   "events": [
     {
-      "uid": "157598",
-      "summary": "\u2042 EZ ECB President-Designate Hernandez de Cos Speaks",
-      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/935-ez-ecb-president-designate-hernandez-de-cos-speaks",
-      "url": "https://www.forexfactory.com/calendar/935-ez-ecb-president-designate-hernandez-de-cos-speaks",
-      "currency": "EUR",
-      "impact": "High",
-      "dt_utc": "2026-12-07T13:30:00+00:00",
-      "dt_local": "2026-12-07T03:30:00-10:00"
-    },
-    {
-      "uid": "147793",
-      "summary": "\u2042 AU Cash Rate",
-      "description": "Impact: High\n\nForecast: 4.85%\n\nPrevious: 4.85%\n\nView Event: https://www.forexfactory.com/calendar/21-au-cash-rate",
-      "url": "https://www.forexfactory.com/calendar/21-au-cash-rate",
-      "currency": "AUD",
-      "impact": "High",
-      "dt_utc": "2026-12-08T03:30:00+00:00",
-      "dt_local": "2026-12-07T17:30:00-10:00"
-    },
-    {
-      "uid": "147794",
-      "summary": "\u2042 AU RBA Rate Statement",
-      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/22-au-rba-rate-statement",
-      "url": "https://www.forexfactory.com/calendar/22-au-rba-rate-statement",
-      "currency": "AUD",
-      "impact": "High",
-      "dt_utc": "2026-12-08T03:30:00+00:00",
-      "dt_local": "2026-12-07T17:30:00-10:00"
-    },
-    {
-      "uid": "147802",
-      "summary": "\u2042 AU RBA Press Conference",
-      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/906-au-rba-press-conference",
-      "url": "https://www.forexfactory.com/calendar/906-au-rba-press-conference",
-      "currency": "AUD",
-      "impact": "High",
-      "dt_utc": "2026-12-08T04:30:00+00:00",
-      "dt_local": "2026-12-07T18:30:00-10:00"
-    },
-    {
-      "uid": "148870",
-      "summary": "\u2042 NZ Official Cash Rate",
-      "description": "Impact: High\n\nForecast: 3.00%\n\nPrevious: 2.75%\n\nView Event: https://www.forexfactory.com/calendar/23-nz-official-cash-rate",
-      "url": "https://www.forexfactory.com/calendar/23-nz-official-cash-rate",
-      "currency": "NZD",
-      "impact": "High",
-      "dt_utc": "2026-12-09T01:00:00+00:00",
-      "dt_local": "2026-12-08T15:00:00-10:00"
-    },
-    {
-      "uid": "148872",
-      "summary": "\u2042 NZ RBNZ Monetary Policy Statement",
-      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/416-nz-rbnz-monetary-policy-statement",
-      "url": "https://www.forexfactory.com/calendar/416-nz-rbnz-monetary-policy-statement",
-      "currency": "NZD",
-      "impact": "High",
-      "dt_utc": "2026-12-09T01:00:00+00:00",
-      "dt_local": "2026-12-08T15:00:00-10:00"
-    },
-    {
-      "uid": "148871",
-      "summary": "\u2042 NZ RBNZ Rate Statement",
-      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/24-nz-rbnz-rate-statement",
-      "url": "https://www.forexfactory.com/calendar/24-nz-rbnz-rate-statement",
-      "currency": "NZD",
-      "impact": "High",
-      "dt_utc": "2026-12-09T01:00:00+00:00",
-      "dt_local": "2026-12-08T15:00:00-10:00"
-    },
-    {
-      "uid": "148873",
-      "summary": "\u2042 NZ RBNZ Press Conference",
-      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/406-nz-rbnz-press-conference",
-      "url": "https://www.forexfactory.com/calendar/406-nz-rbnz-press-conference",
-      "currency": "NZD",
-      "impact": "High",
-      "dt_utc": "2026-12-09T02:00:00+00:00",
-      "dt_local": "2026-12-08T16:00:00-10:00"
-    },
-    {
-      "uid": "146546",
-      "summary": "\u2042 CA BOC Rate Statement",
-      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/14-ca-boc-rate-statement",
-      "url": "https://www.forexfactory.com/calendar/14-ca-boc-rate-statement",
+      "uid": "149181",
+      "summary": "\u2042 CA CPI m/m",
+      "description": "Impact: High\n\nForecast: -0.4%\n\nPrevious: 0.2%\n\nView Event: https://www.forexfactory.com/calendar/80-ca-cpi-mm",
+      "url": "https://www.forexfactory.com/calendar/80-ca-cpi-mm",
       "currency": "CAD",
       "impact": "High",
-      "dt_utc": "2026-12-09T14:45:00+00:00",
-      "dt_local": "2026-12-09T04:45:00-10:00"
+      "dt_utc": "2026-12-14T13:30:00+00:00",
+      "dt_local": "2026-12-14T03:30:00-10:00"
     },
     {
-      "uid": "146538",
-      "summary": "\u2042 CA Overnight Rate",
-      "description": "Impact: High\n\nForecast: 2.75%\n\nPrevious: 2.50%\n\nView Event: https://www.forexfactory.com/calendar/13-ca-overnight-rate",
-      "url": "https://www.forexfactory.com/calendar/13-ca-overnight-rate",
+      "uid": "149182",
+      "summary": "\u2042 CA Median CPI y/y",
+      "description": "Impact: High\n\nForecast: 2.1%\n\nPrevious: 2.0%\n\nView Event: https://www.forexfactory.com/calendar/659-ca-median-cpi-yy",
+      "url": "https://www.forexfactory.com/calendar/659-ca-median-cpi-yy",
       "currency": "CAD",
       "impact": "High",
-      "dt_utc": "2026-12-09T14:45:00+00:00",
-      "dt_local": "2026-12-09T04:45:00-10:00"
+      "dt_utc": "2026-12-14T13:30:00+00:00",
+      "dt_local": "2026-12-14T03:30:00-10:00"
     },
     {
-      "uid": "146558",
-      "summary": "\u2042 CA BOC Press Conference",
-      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/471-ca-boc-press-conference",
-      "url": "https://www.forexfactory.com/calendar/471-ca-boc-press-conference",
+      "uid": "149183",
+      "summary": "\u2042 CA Trimmed CPI y/y",
+      "description": "Impact: High\n\nForecast: 1.9%\n\nPrevious: 1.8%\n\nView Event: https://www.forexfactory.com/calendar/657-ca-trimmed-cpi-yy",
+      "url": "https://www.forexfactory.com/calendar/657-ca-trimmed-cpi-yy",
       "currency": "CAD",
       "impact": "High",
-      "dt_utc": "2026-12-09T15:30:00+00:00",
-      "dt_local": "2026-12-09T05:30:00-10:00"
+      "dt_utc": "2026-12-14T13:30:00+00:00",
+      "dt_local": "2026-12-14T03:30:00-10:00"
     },
     {
-      "uid": "146501",
-      "summary": "\u2042 US Federal Funds Rate",
-      "description": "Impact: High\n\nForecast: 4.25%\n\nPrevious: 4.00%\n\nView Event: https://www.forexfactory.com/calendar/1-us-federal-funds-rate",
-      "url": "https://www.forexfactory.com/calendar/1-us-federal-funds-rate",
-      "currency": "USD",
-      "impact": "High",
-      "dt_utc": "2026-12-09T19:00:00+00:00",
-      "dt_local": "2026-12-09T09:00:00-10:00"
-    },
-    {
-      "uid": "146513",
-      "summary": "\u2042 US FOMC Economic Projections",
-      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/527-us-fomc-economic-projections",
-      "url": "https://www.forexfactory.com/calendar/527-us-fomc-economic-projections",
-      "currency": "USD",
-      "impact": "High",
-      "dt_utc": "2026-12-09T19:00:00+00:00",
-      "dt_local": "2026-12-09T09:00:00-10:00"
-    },
-    {
-      "uid": "146509",
-      "summary": "\u2042 US FOMC Statement",
-      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/4-us-fomc-statement",
-      "url": "https://www.forexfactory.com/calendar/4-us-fomc-statement",
-      "currency": "USD",
-      "impact": "High",
-      "dt_utc": "2026-12-09T19:00:00+00:00",
-      "dt_local": "2026-12-09T09:00:00-10:00"
-    },
-    {
-      "uid": "146521",
-      "summary": "\u2042 US FOMC Press Conference",
-      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/512-us-fomc-press-conference",
-      "url": "https://www.forexfactory.com/calendar/512-us-fomc-press-conference",
-      "currency": "USD",
-      "impact": "High",
-      "dt_utc": "2026-12-09T19:30:00+00:00",
-      "dt_local": "2026-12-09T09:30:00-10:00"
-    },
-    {
-      "uid": "147413",
-      "summary": "\u2042 SZ SNB Monetary Policy Assessment",
-      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/18-sz-snb-monetary-policy-assessment",
-      "url": "https://www.forexfactory.com/calendar/18-sz-snb-monetary-policy-assessment",
-      "currency": "CHF",
-      "impact": "High",
-      "dt_utc": "2026-12-10T08:30:00+00:00",
-      "dt_local": "2026-12-09T22:30:00-10:00"
-    },
-    {
-      "uid": "147414",
-      "summary": "\u2042 SZ SNB Policy Rate",
-      "description": "Impact: High\n\nForecast: 0.00%\n\nPrevious: 0.00%\n\nView Event: https://www.forexfactory.com/calendar/834-sz-snb-policy-rate",
-      "url": "https://www.forexfactory.com/calendar/834-sz-snb-policy-rate",
-      "currency": "CHF",
-      "impact": "High",
-      "dt_utc": "2026-12-10T08:30:00+00:00",
-      "dt_local": "2026-12-09T22:30:00-10:00"
-    },
-    {
-      "uid": "147415",
-      "summary": "\u2042 SZ SNB Press Conference",
-      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/163-sz-snb-press-conference",
-      "url": "https://www.forexfactory.com/calendar/163-sz-snb-press-conference",
-      "currency": "CHF",
-      "impact": "High",
-      "dt_utc": "2026-12-10T09:00:00+00:00",
-      "dt_local": "2026-12-09T23:00:00-10:00"
-    },
-    {
-      "uid": "148370",
-      "summary": "\u2042 US Core CPI m/m",
-      "description": "Impact: High\n\nForecast: 0.2%\n\nPrevious: 0.3%\n\nView Event: https://www.forexfactory.com/calendar/79-us-core-cpi-mm",
-      "url": "https://www.forexfactory.com/calendar/79-us-core-cpi-mm",
-      "currency": "USD",
-      "impact": "High",
-      "dt_utc": "2026-12-10T13:30:00+00:00",
-      "dt_local": "2026-12-10T03:30:00-10:00"
-    },
-    {
-      "uid": "153059",
-      "summary": "\u2042 US Core CPI y/y",
-      "description": "Impact: High\n\nForecast: 2.9%\n\nPrevious: 2.6%\n\nView Event: https://www.forexfactory.com/calendar/933-us-core-cpi-yy",
-      "url": "https://www.forexfactory.com/calendar/933-us-core-cpi-yy",
-      "currency": "USD",
-      "impact": "High",
-      "dt_utc": "2026-12-10T13:30:00+00:00",
-      "dt_local": "2026-12-10T03:30:00-10:00"
-    },
-    {
-      "uid": "148341",
-      "summary": "\u2042 US CPI m/m",
-      "description": "Impact: High\n\nForecast: -0.1%\n\nPrevious: 0.4%\n\nView Event: https://www.forexfactory.com/calendar/78-us-cpi-mm",
-      "url": "https://www.forexfactory.com/calendar/78-us-cpi-mm",
-      "currency": "USD",
-      "impact": "High",
-      "dt_utc": "2026-12-10T13:30:00+00:00",
-      "dt_local": "2026-12-10T03:30:00-10:00"
-    },
-    {
-      "uid": "148355",
-      "summary": "\u2042 US CPI y/y",
-      "description": "Impact: High\n\nForecast: 3.7%\n\nPrevious: 3.7%\n\nView Event: https://www.forexfactory.com/calendar/884-us-cpi-yy",
-      "url": "https://www.forexfactory.com/calendar/884-us-cpi-yy",
-      "currency": "USD",
-      "impact": "High",
-      "dt_utc": "2026-12-10T13:30:00+00:00",
-      "dt_local": "2026-12-10T03:30:00-10:00"
-    },
-    {
-      "uid": "151578",
-      "summary": "\u2042 UK GDP m/m",
-      "description": "Impact: High\n\nForecast: 0.1%\n\nPrevious: 0.2%\n\nView Event: https://www.forexfactory.com/calendar/804-uk-gdp-mm",
-      "url": "https://www.forexfactory.com/calendar/804-uk-gdp-mm",
+      "uid": "151098",
+      "summary": "\u2042 UK Unemployment Rate",
+      "description": "Impact: High\n\nForecast: 4.6%\n\nPrevious: 4.6%\n\nView Event: https://www.forexfactory.com/calendar/58-uk-unemployment-rate",
+      "url": "https://www.forexfactory.com/calendar/58-uk-unemployment-rate",
       "currency": "GBP",
       "impact": "High",
-      "dt_utc": "2026-12-11T07:00:00+00:00",
-      "dt_local": "2026-12-10T21:00:00-10:00"
+      "dt_utc": "2026-12-15T07:00:00+00:00",
+      "dt_local": "2026-12-14T21:00:00-10:00"
+    },
+    {
+      "uid": "148406",
+      "summary": "\u2042 US Core PPI m/m",
+      "description": "Impact: High\n\nForecast: 0.2%\n\nPrevious: 0.3%\n\nView Event: https://www.forexfactory.com/calendar/87-us-core-ppi-mm",
+      "url": "https://www.forexfactory.com/calendar/87-us-core-ppi-mm",
+      "currency": "USD",
+      "impact": "High",
+      "dt_utc": "2026-12-15T13:30:00+00:00",
+      "dt_local": "2026-12-15T03:30:00-10:00"
+    },
+    {
+      "uid": "148394",
+      "summary": "\u2042 US PPI m/m",
+      "description": "Impact: High\n\nForecast: -0.2%\n\nPrevious: 0.3%\n\nView Event: https://www.forexfactory.com/calendar/86-us-ppi-mm",
+      "url": "https://www.forexfactory.com/calendar/86-us-ppi-mm",
+      "currency": "USD",
+      "impact": "High",
+      "dt_utc": "2026-12-15T13:30:00+00:00",
+      "dt_local": "2026-12-15T03:30:00-10:00"
+    },
+    {
+      "uid": "151466",
+      "summary": "\u2042 UK CPI y/y",
+      "description": "Impact: High\n\nForecast: 3.7%\n\nPrevious: 3.6%\n\nView Event: https://www.forexfactory.com/calendar/82-uk-cpi-yy",
+      "url": "https://www.forexfactory.com/calendar/82-uk-cpi-yy",
+      "currency": "GBP",
+      "impact": "High",
+      "dt_utc": "2026-12-16T07:00:00+00:00",
+      "dt_local": "2026-12-15T21:00:00-10:00"
+    },
+    {
+      "uid": "148048",
+      "summary": "\u2042 US Core Retail Sales m/m",
+      "description": "Impact: High\n\nForecast: -0.1%\n\nPrevious: 0.6%\n\nView Event: https://www.forexfactory.com/calendar/112-us-core-retail-sales-mm",
+      "url": "https://www.forexfactory.com/calendar/112-us-core-retail-sales-mm",
+      "currency": "USD",
+      "impact": "High",
+      "dt_utc": "2026-12-16T13:30:00+00:00",
+      "dt_local": "2026-12-16T03:30:00-10:00"
+    },
+    {
+      "uid": "148036",
+      "summary": "\u2042 US Retail Sales m/m",
+      "description": "Impact: High\n\nForecast: 0.0%\n\nPrevious: 0.2%\n\nView Event: https://www.forexfactory.com/calendar/102-us-retail-sales-mm",
+      "url": "https://www.forexfactory.com/calendar/102-us-retail-sales-mm",
+      "currency": "USD",
+      "impact": "High",
+      "dt_utc": "2026-12-16T13:30:00+00:00",
+      "dt_local": "2026-12-16T03:30:00-10:00"
+    },
+    {
+      "uid": "150022",
+      "summary": "\u2042 NZ GDP q/q",
+      "description": "Impact: High\n\nForecast: 0.5%\n\nPrevious: 0.2%\n\nView Event: https://www.forexfactory.com/calendar/30-nz-gdp-qq",
+      "url": "https://www.forexfactory.com/calendar/30-nz-gdp-qq",
+      "currency": "NZD",
+      "impact": "High",
+      "dt_utc": "2026-12-16T21:45:00+00:00",
+      "dt_local": "2026-12-16T11:45:00-10:00"
+    },
+    {
+      "uid": "148152",
+      "summary": "\u2042 AU Employment Change",
+      "description": "Impact: High\n\nForecast: 20.5K\n\nPrevious: -43.5K\n\nView Event: https://www.forexfactory.com/calendar/73-au-employment-change",
+      "url": "https://www.forexfactory.com/calendar/73-au-employment-change",
+      "currency": "AUD",
+      "impact": "High",
+      "dt_utc": "2026-12-17T00:30:00+00:00",
+      "dt_local": "2026-12-16T14:30:00-10:00"
+    },
+    {
+      "uid": "148153",
+      "summary": "\u2042 AU Unemployment Rate",
+      "description": "Impact: High\n\nForecast: 4.9%\n\nPrevious: 4.9%\n\nView Event: https://www.forexfactory.com/calendar/64-au-unemployment-rate",
+      "url": "https://www.forexfactory.com/calendar/64-au-unemployment-rate",
+      "currency": "AUD",
+      "impact": "High",
+      "dt_utc": "2026-12-17T00:30:00+00:00",
+      "dt_local": "2026-12-16T14:30:00-10:00"
+    },
+    {
+      "uid": "150727",
+      "summary": "\u2042 UK Monetary Policy Summary",
+      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/628-uk-monetary-policy-summary",
+      "url": "https://www.forexfactory.com/calendar/628-uk-monetary-policy-summary",
+      "currency": "GBP",
+      "impact": "High",
+      "dt_utc": "2026-12-17T12:00:00+00:00",
+      "dt_local": "2026-12-17T02:00:00-10:00"
+    },
+    {
+      "uid": "150729",
+      "summary": "\u2042 UK MPC Official Bank Rate Votes",
+      "description": "Impact: High\n\nForecast: 6-0-3\n\nPrevious: 9-0-0\n\nView Event: https://www.forexfactory.com/calendar/305-uk-mpc-official-bank-rate-votes",
+      "url": "https://www.forexfactory.com/calendar/305-uk-mpc-official-bank-rate-votes",
+      "currency": "GBP",
+      "impact": "High",
+      "dt_utc": "2026-12-17T12:00:00+00:00",
+      "dt_local": "2026-12-17T02:00:00-10:00"
+    },
+    {
+      "uid": "150728",
+      "summary": "\u2042 UK Official Bank Rate",
+      "description": "Impact: High\n\nForecast: 4.25%\n\nPrevious: 4.00%\n\nView Event: https://www.forexfactory.com/calendar/15-uk-official-bank-rate",
+      "url": "https://www.forexfactory.com/calendar/15-uk-official-bank-rate",
+      "currency": "GBP",
+      "impact": "High",
+      "dt_utc": "2026-12-17T12:00:00+00:00",
+      "dt_local": "2026-12-17T02:00:00-10:00"
+    },
+    {
+      "uid": "150544",
+      "summary": "\u2042 EZ Main Refinancing Rate",
+      "description": "Impact: High\n\nForecast: 2.90%\n\nPrevious: 2.65%\n\nView Event: https://www.forexfactory.com/calendar/12-ez-main-refinancing-rate",
+      "url": "https://www.forexfactory.com/calendar/12-ez-main-refinancing-rate",
+      "currency": "EUR",
+      "impact": "High",
+      "dt_utc": "2026-12-17T13:15:00+00:00",
+      "dt_local": "2026-12-17T03:15:00-10:00"
+    },
+    {
+      "uid": "150545",
+      "summary": "\u2042 EZ Monetary Policy Statement",
+      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/825-ez-monetary-policy-statement",
+      "url": "https://www.forexfactory.com/calendar/825-ez-monetary-policy-statement",
+      "currency": "EUR",
+      "impact": "High",
+      "dt_utc": "2026-12-17T13:15:00+00:00",
+      "dt_local": "2026-12-17T03:15:00-10:00"
+    },
+    {
+      "uid": "150543",
+      "summary": "\u2042 EZ ECB Press Conference",
+      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/7-ez-ecb-press-conference",
+      "url": "https://www.forexfactory.com/calendar/7-ez-ecb-press-conference",
+      "currency": "EUR",
+      "impact": "High",
+      "dt_utc": "2026-12-17T13:45:00+00:00",
+      "dt_local": "2026-12-17T03:45:00-10:00"
+    },
+    {
+      "uid": "148566",
+      "summary": "\u2042 JN BOJ Policy Rate",
+      "description": "Impact: High\n\nForecast: <1.50%\n\nPrevious: <1.25%\n\nView Event: https://www.forexfactory.com/calendar/641-jn-boj-policy-rate",
+      "url": "https://www.forexfactory.com/calendar/641-jn-boj-policy-rate",
+      "currency": "JPY",
+      "impact": "High",
+      "dt_utc": "2026-12-18T03:30:00+00:00",
+      "dt_local": "2026-12-17T17:30:00-10:00"
+    },
+    {
+      "uid": "148567",
+      "summary": "\u2042 JN Monetary Policy Statement",
+      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/371-jn-monetary-policy-statement",
+      "url": "https://www.forexfactory.com/calendar/371-jn-monetary-policy-statement",
+      "currency": "JPY",
+      "impact": "High",
+      "dt_utc": "2026-12-18T03:30:00+00:00",
+      "dt_local": "2026-12-17T17:30:00-10:00"
+    },
+    {
+      "uid": "148568",
+      "summary": "\u2042 JN BOJ Press Conference",
+      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/20-jn-boj-press-conference",
+      "url": "https://www.forexfactory.com/calendar/20-jn-boj-press-conference",
+      "currency": "JPY",
+      "impact": "High",
+      "dt_utc": "2026-12-18T06:30:00+00:00",
+      "dt_local": "2026-12-17T20:30:00-10:00"
     }
   ],
   "sent_alerts": []
