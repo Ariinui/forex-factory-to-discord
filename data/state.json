@@ -1,48 +1,18 @@
 {
-  "generated_at": "2026-12-27T01:31:22.510662+00:00",
+  "generated_at": "2026-12-27T07:44:29.009862+00:00",
   "last_summary_sent_at": "2026-12-21T23:50:38.840495+00:00",
   "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.ics",
   "timezone": "Pacific/Tahiti",
   "events": [
     {
-      "uid": "149230",
-      "summary": "\u2042 CA GDP m/m",
-      "description": "Impact: High\n\nForecast: 0.2%\n\nPrevious: -0.3%\n\nView Event: https://www.forexfactory.com/calendar/29-ca-gdp-mm",
-      "url": "https://www.forexfactory.com/calendar/29-ca-gdp-mm",
-      "currency": "CAD",
-      "impact": "High",
-      "dt_utc": "2026-12-23T13:30:00+00:00",
-      "dt_local": "2026-12-23T03:30:00-10:00"
-    },
-    {
-      "uid": "148238",
-      "summary": "\u2042 US Core PCE Price Index m/m",
-      "description": "Impact: High\n\nForecast: 0.2%\n\nPrevious: 0.3%\n\nView Event: https://www.forexfactory.com/calendar/85-us-core-pce-price-index-mm",
-      "url": "https://www.forexfactory.com/calendar/85-us-core-pce-price-index-mm",
+      "uid": "146530",
+      "summary": "\u2042 US FOMC Meeting Minutes",
+      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/304-us-fomc-meeting-minutes",
+      "url": "https://www.forexfactory.com/calendar/304-us-fomc-meeting-minutes",
       "currency": "USD",
       "impact": "High",
-      "dt_utc": "2026-12-23T13:30:00+00:00",
-      "dt_local": "2026-12-23T03:30:00-10:00"
-    },
-    {
-      "uid": "148313",
-      "summary": "\u2042 US Final GDP q/q",
-      "description": "Impact: High\n\nForecast: 4.3%\n\nPrevious: 4.3%\n\nView Event: https://www.forexfactory.com/calendar/28-us-final-gdp-qq",
-      "url": "https://www.forexfactory.com/calendar/28-us-final-gdp-qq",
-      "currency": "USD",
-      "impact": "High",
-      "dt_utc": "2026-12-23T13:30:00+00:00",
-      "dt_local": "2026-12-23T03:30:00-10:00"
-    },
-    {
-      "uid": "158544",
-      "summary": "\u2042 JN BOJ Gov Ueda Speaks",
-      "description": "Impact: High\n\nView Event: https://www.forexfactory.com/calendar/892-jn-boj-gov-ueda-speaks",
-      "url": "https://www.forexfactory.com/calendar/892-jn-boj-gov-ueda-speaks",
-      "currency": "JPY",
-      "impact": "High",
-      "dt_utc": "2026-12-24T03:44:00+00:00",
-      "dt_local": "2026-12-23T17:44:00-10:00"
+      "dt_utc": "2026-12-30T19:00:00+00:00",
+      "dt_local": "2026-12-30T09:00:00-10:00"
     }
   ],
   "sent_alerts": []
